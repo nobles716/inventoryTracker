@@ -1,0 +1,30 @@
+{
+    "products": {
+        "B100": {
+            "sku": "B100",
+            "name": "Basketball",
+            "category": "Sports",
+            "price": 30.0,
+            "quantity": 36,
+            "low_stock_threshold": 5,
+            "active": true
+        }
+    },
+    "sales": [
+        {
+            "sku": "B100",
+            "quantity": 5,
+            "revenue": 150.0
+        },
+        {
+            "sku": "B100",
+            "quantity": 2,
+            "revenue": 60.0
+        },
+        {
+            "sku": "B100",
+            "quantity": 2,
+            "revenue": 60.0
+        }
+    ]
+}
