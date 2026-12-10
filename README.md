@@ -2,7 +2,15 @@
 
 Author: Prodigy Nobles
 Course: COSC 240
+## Week 1 - Project Introduction and Planning
 
+The purpose of this project is to develop
+an inventory and sales tracker using Python.
+
+I selected a sporting goods store as my
+business scenario and identified the main
+features needed to manage products,
+inventory, and sales.
 ## Week 2 - Project Charter and Calculation Prototype
 
 I created a project charter for a sporting goods
