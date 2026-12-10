@@ -210,3 +210,89 @@ Enter your choice:
 
 The menu will repeat until the user
 chooses to exit the program.
+
+## Development Progress After Week 5
+
+### Core Program Development
+The program allows users to add, search,
+update, deactivate, and restock products.
+It also records sales and prevents overselling.
+
+### Data Storage
+JSON files are used to save and load
+inventory and sales information.
+
+## Week 6 - Menu Loops and Functions
+
+I created a repeating menu with separate functions for adding products, searching, restocking, and recording sales.
+
+## Week 7 - String Handling and Checkpoint 1
+
+I worked on product searches, readable menu options, SKU handling, and formatting prices to two decimal places.
+
+## Week 8 - Lists and Dictionaries
+
+Products are stored in a dictionary using SKUs. Sales are stored in a list. The program supports product updates, inventory reports, low-stock reports, and sales reports.
+
+## Week 9 - Product Class
+
+I created a Product class and a SportsProduct subclass to organize product information and calculate inventory value.
+
+## Week 10 - Exceptions and Test Suite
+
+I tested valid sales, invalid quantities, duplicate SKUs, missing products, inactive products, and overselling. A rejected oversell left inventory and sales totals unchanged during manual testing.
+
+## Week 11 - Modules and Integration Checkpoint
+
+I separated the program into main.py, inventory.py, products.py, validation.py, transaction.py, and test_inventory.py. Each file has a different responsibility.
+
+## Week 12 - Persistent JSON Data
+
+The program uses inventory.json to save and load inventory and sales information. I tested saving data, exiting the program, and restarting it to confirm that inventory quantities were preserved.
+## Week 13 - Inheritance
+
+The Transaction class is the parent class
+of the Sale and Restock classes.
+Each subclass has its own description
+of the transaction.
+
+## Week 14 - Recursion
+
+A recursive function calculates the total
+number of units sold. The recursive result
+matched the regular sales report.
+
+## Week 15 - Final Testing and Reports
+
+The program generates inventory, low-stock,
+sales, revenue, and best-selling product reports.
+
+Testing included valid sales, overselling,
+duplicate SKUs, invalid quantities, and
+inactive products.
+
+## Week 16 - Final Delivery
+
+The Python source files and README have
+been uploaded to a public GitHub repository.
+
+### How to Run the Program
+
+Open the project folder and run:
+
+python main.py
+
+### How to Run the Tests
+
+python test_inventory.py
+
+### Individual Reflection
+
+This project helped me understand Python
+functions, classes, inheritance, recursion,
+validation, and JSON storage.
+
+One of my biggest challenges was fixing
+errors and connecting multiple Python files.
+Testing helped me improve the program
+and identify mistakes.
