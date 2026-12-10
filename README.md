@@ -3,7 +3,28 @@
 Author: Prodigy Nobles
 Course: COSC 240
 
-## Project Charter
+## Week 2 - Project Charter and Calculation Prototype
+
+I created a project charter for a sporting goods
+store and developed a Python prototype to
+calculate product subtotals.
+
+The GitHub repository includes a README,
+.gitignore, and prototype.py.
+
+## Week 3 - Product Data and State Trace
+
+I organized product information using SKUs,
+product names, categories, prices, quantities,
+low-stock thresholds, and active status.
+
+I created a state trace to demonstrate how
+inventory quantities change after restocking
+and recording sales.
+
+The expected inventory and sales receipt
+outputs are documented in the README.
+
 
 ### Store Scenario
 
@@ -15,7 +36,7 @@ workout equipment. This program will
 help the store keep track of its products
 and sales while staying organized.
 
-###Project Purpose
+### Project Purpose
 
 The goal is to help the store manage 
 its inventory and track sales while
